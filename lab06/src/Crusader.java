@@ -1,5 +1,3 @@
-package src;
-
 public class Crusader extends Character implements Knight{
     private boolean isGuarding = false;
     public Crusader(String name) {

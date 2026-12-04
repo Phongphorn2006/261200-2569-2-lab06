@@ -1,8 +1,4 @@
-package src;
-
-import java.lang.Character;
-
-public class Spellcaster extends java.lang.Character implements Wizard{
+public class Spellcaster extends Character implements Wizard{
     public Spellcaster(String name) {
         super(name);
     }

@@ -1,5 +1,3 @@
-package src;
-
 public class Main {
     void main(){
         Character harry = new Spellcaster("Harry Potter");

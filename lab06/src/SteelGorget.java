@@ -1,5 +1,3 @@
-package src;
-
 public class SteelGorget extends Accessory implements Gorget{
     private double bonusDamage;
     private double bonusDefense;

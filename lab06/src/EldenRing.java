@@ -1,5 +1,3 @@
-package src;
-
 public class EldenRing extends Accessory implements Ring{
     private double bonusMN;
     private double bonusDamage;

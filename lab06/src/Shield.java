@@ -1,5 +1,3 @@
-package src;
-
 public class Shield {
     private int level = 1;
     private String name;

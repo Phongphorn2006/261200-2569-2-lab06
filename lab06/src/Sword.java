@@ -1,5 +1,3 @@
-package src;
-
 public class Sword {
     private int level = 1;
     private String name;

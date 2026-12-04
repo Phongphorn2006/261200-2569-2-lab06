@@ -1,5 +1,3 @@
-package src;
-
 public abstract class Accessory implements RPGAccessory {
     protected String name;
     protected int level = 1;

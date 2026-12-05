@@ -1,0 +1,16 @@
+สิ่งที่ทำได้ดี
+    -มีการสร้าง abstract class เพื่อที่เมื่อเวลาสร้าง subclass จะได้ไม่จำเป็นต้อง copy methods ต่างๆ มาใส่ใน
+    subclass ซ้ำ ถ้าหากต้องการปรับเปลี่ยนแค่ Override method นั้นๆ
+    - เมธอด recalculateStats() ในคลาส Character รีเซ็ตค่ากลับไปที่ Base Stats
+    ก่อนแล้วจึงบวกโบนัสจากอาวุธและเครื่องประดับใหม่ทั้งหมด
+    -การแยก equipWeapon(Sword) และ equipWeapon(Shield) ทำให้ฝั่ง Client เรียกใช้งานได้สะดวกและอ่านเข้าใจง่าย
+    -เปลี่ยน parameter ใน method ของ subclass ที่มีหน้าที่โจมตีให้รับ character ดูสมจริงและตรงกับหน้าที่ของมันมากกว่า
+สิ่งที่ควรปรับ
+    -unequipWeapon(Sword sword) และ unequipWeapon(Shield shield) รับออบเจกต์อาวุธเข้ามาเป็นพารามิเตอร์
+    แต่ไม่ได้เช็กว่าอาวุธที่ส่งเข้ามาตรงกับชิ้นที่สวมใส่อยู่จริงหรือไม่
+    -Duplicate Accessory Equipping ตัวละคร draco สามารถเรียก equipAccessory(blackGorget)
+    ซ้ำด้วยออบเจกต์ตัวเดิมได้ถึง 3 ครั้ง
+    -Magic Numbers มีตัวเลขที่ไม่มีคำอธิบายกระจายอยู่ในหลายคลาส ควรประกาศเป็นค่าคงที่ private static final ที่สื่อความหมายชัดเจน
+    -Sword และ Shield โค้ดซ้ำซ้อน คลาส Sword.java และ Shield.java มีโครงสร้างและฟิลด์ที่เหมือนกันเกือบทั้งหมด
+    (เนื้อหาก่อนเรียนเรื่อง module lecture4)
+    -Sword และ Shield สามารถทำให้ช่องอาวุธว่างได้ ซึ่งซ้ำซ้อนกับหน้าที่ของ unequipWeapon() และอาจทำให้เกิดความสับสน

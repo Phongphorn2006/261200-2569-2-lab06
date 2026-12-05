@@ -7,7 +7,7 @@ public abstract class Accessory implements RPGAccessory {
         this.name = name;
     }
 
-    @Override
+
     public String getName() {
         return name;
     }

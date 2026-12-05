@@ -3,6 +3,7 @@ public class Crusader extends Character implements Knight{
     public Crusader(String name) {
         super(name);
     }
+
     public void slashTo(Character a) {
         double mnCost = 25;
         double mulPower = 1.5;

@@ -17,9 +17,9 @@ public interface RPGCharacter {
 
     /** Increments level by 1 and update your hp, mn ,and recalculate stats
      * requires: none
-     * return: The character's level increases by 1, stats are updated,
-     *         mn increases by 2 * new level, and hp increases by 10 * new level
-     * effect: none
+     * return: none
+     * effect:  The character's level increases by 1, stats are updated,
+     *           mn increases by 2 * new level, and hp increases by 10 * new level
      * */
     void levelUP();
 
@@ -39,8 +39,7 @@ public interface RPGCharacter {
 
     /** Equips a sword or shield to the character.(overloading method)
      * requires: The weapon argument is a valid object,It can be null.
-     * return: The character holds the given weapon in the respective slot,
-     *         and total stats reflect the new equipment.
+     * return: none
      * effect: Updates the sword or shield reference and recalculates stats.
      * */
     void equipWeapon(Sword sword);
@@ -48,8 +47,7 @@ public interface RPGCharacter {
 
     /** Unequips a sword or shield from the character.(overloading method)
      * requires: The weapon argument is a valid object,It can be null.
-     * return: If a weapon was in that slot, the slot becomes null
-     *         and stats are updated; otherwise, state remains unchanged.
+     * return: none
      * effect: Updates the sword or shield reference and recalculates stats.
      * */
     void unequipWeapon(Sword sword);
@@ -57,28 +55,26 @@ public interface RPGCharacter {
 
     /** Equips an accessory if the character has an available slot.
      * requires: acc is not null.
-     * return: If the accessory list had fewer than 3 items, acc is added,
+     * return: none
+     * effect: If the accessory list had fewer than 3 items, acc is added,
      *         total stats are updated, and if acc is a Ring,
      *         mn increases by the ring's bonus; otherwise, the state is unchanged.
-     * effect: Modifies accessories, mn, and total stats;
-     *         prints a confirmation or "not found" message to the console.
      * */
     void equipAccessory(Accessory acc);
 
     /**Unequips a specific equipped accessory from the character.
      * requires: acc is not null.
-     * return: If acc was equipped, it is removed from the list,
+     * return: none
+     * effect: If acc was equipped, it is removed from the list,
      *         total stats are updated, and if acc is a Ring,
      *         mn decreases by the ring's bonus; otherwise, state is unchanged.
-     * effect: Modifies accessories, mn, and total stats;
-     *         prints a confirmation or "not found" message to the console.
      * */
     void unequipAccessory(Accessory acc);
 
     /**Displays the character's current stats and character's equipment.
      * requires: none
-     * return: Character stats are up-to-date and all status details are output
-     * effect: Recalculates stats
+     * return: none
+     * effect: Character stats are up-to-date and all status details are output
      * */
     void charStatus();
 

@@ -128,7 +128,7 @@ public abstract class Character implements RPGCharacter {
         if ( this.shield != null){
             this.shield = null;
             recalculateStats();
-        }else IO.println("The sword is not equipped. ");
+        }else IO.println("The shield is not equipped. ");
     }
 
     public void equipAccessory(Accessory acc) {
